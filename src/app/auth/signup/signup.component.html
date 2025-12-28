@@ -1,0 +1,59 @@
+<div class="signup-bg">
+  <div class="signup-container">
+
+    <!-- LEFT SIDE (VIDEO) -->
+    <div class="signup-left">
+      <video autoplay muted loop playsinline>
+        <source src="assets/videos/signup-video.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+    </div>
+
+    <!-- RIGHT SIDE (FORM) -->
+    <div class="signup-right">
+      <h2>Create Account</h2>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input
+          type="email"
+          class="form-control"
+          [(ngModel)]="email"
+          placeholder="Enter email"
+        />
+      </div>
+
+      <div class="form-group mt-3">
+        <label>Password</label>
+        <input
+          type="password"
+          class="form-control"
+          [(ngModel)]="password"
+          placeholder="Enter password"
+        />
+      </div>
+
+      <div *ngIf="message" class="alert alert-success mt-3">
+        {{ message }}
+      </div>
+
+      <div *ngIf="error" class="alert alert-danger mt-3">
+        {{ error }}
+      </div>
+
+      <button
+        class="btn btn-success w-100 mt-4"
+        (click)="signup()"
+        [disabled]="loading"
+      >
+        {{ loading ? 'Creating account...' : 'Sign Up' }}
+      </button>
+
+      <p class="text-center mt-3">
+        Already have an account?
+        <a routerLink="/auth/login">Login</a>
+      </p>
+    </div>
+
+  </div>
+</div>

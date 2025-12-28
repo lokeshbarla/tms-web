@@ -1,0 +1,151 @@
+/* ===== FULL PAGE BACKGROUND ===== */
+.login-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c4c9e2, #1e0537);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== LOGIN CARD ===== */
+.login-page {
+  width: 900px;
+  height: 520px;
+  display: flex;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== LEFT VIDEO ===== */
+.login-left {
+  flex: 2;                  /* smaller than form */
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+.login-left video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;        /* fills space */
+  filter: brightness(0.85);
+  transform: scale(0.9);    /* slightly zoomed out */
+}
+
+/* subtle overlay */
+.login-left::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.35),
+    rgba(0, 0, 0, 0.05)
+  );
+}
+
+/* ===== RIGHT FORM ===== */
+.login-right {
+  flex: 3;                  /* more space for form */
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ===== BIG BOLD SIGN IN ===== */
+.login-right h2 {
+  font-size: 36px;          /* BIG */
+  font-weight: 800;         /* BOLD */
+  letter-spacing: 0.6px;
+  color: #1e0537;
+  margin-bottom: 6px;
+}
+
+/* subtitle */
+.subtitle {
+  font-size: 15px;
+  color: #6b6b6b;
+  margin-bottom: 28px;
+}
+
+/* inputs */
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-control {
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-control:focus {
+  border-color: #5c67f2;
+  box-shadow: 0 0 0 2px rgba(92, 103, 242, 0.15);
+}
+
+/* options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.options a {
+  color: #5c67f2;
+  text-decoration: none;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* button */
+button {
+  height: 44px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* signup */
+.signup {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.signup a {
+  color: #5c67f2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .login-page {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+  }
+
+  .login-left {
+    height: 200px;
+  }
+
+  .login-right {
+    padding: 30px;
+  }
+}

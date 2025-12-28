@@ -1,0 +1,148 @@
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #289812;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse; /* IMPORTANT for column lines */
+  margin-top: 10px;
+  background-color: #fff;
+}
+
+/* Header cells */
+th {
+  background-color: #dae10e;
+  text-align: left;
+  padding: 10px;
+  border: 1px solid #ccc; /* COLUMN LINES */
+  font-weight: 600;
+}
+
+/* Body cells */
+td {
+  padding: 10px;
+  border: 1px solid #ccc; /* COLUMN LINES */
+}
+
+/* Row hover */
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Action buttons inside table */
+td button {
+  background-color: #28a745;
+  margin-right: 5px;
+}
+
+td button:nth-child(1) {
+  background-color: #17a2b8; /* View */
+}
+
+td button:nth-child(2) {
+  background-color: #ffc107; /* Edit */
+  color: #000;
+}
+
+td button:nth-child(3) {
+  background-color: #dc3545; /* Delete */
+}
+.header-actions {
+  display: flex;
+  justify-content: space-between; /* search left, button right */
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.search-input {
+  width: 250px;
+  padding: 6px;
+  border-radius: 25px;  
+}
+
+.add-btn {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+/* Page padding */
+h2 {
+  margin-bottom: 10px;
+}
+
+/* Header row: search on left, add on right */
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Curved search input */
+.search-input {
+  width: 260px;
+  padding: 8px 15px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-input:focus {
+  border-color: #876036;
+  box-shadow: 0 0 5px rgba(115, 156, 199, 0.4);
+}
+
+/* Add button */
+.add-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #1e7e34;
+}
+
+/* Table */
+.table-container {
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #d3dd1c;
+}
+
+th, td {
+  padding: 8px;
+  text-align: left;
+}
+
+/* Error message */
+.error {
+  color: red;
+  font-weight: bold;
+}

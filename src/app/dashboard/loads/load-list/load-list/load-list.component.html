@@ -1,0 +1,49 @@
+<h2>Loads List</h2>
+
+<!-- Header actions -->
+<div class="header-actions">
+  <input
+    type="text"
+    placeholder="Search by name or ID"
+    [(ngModel)]="searchText"
+    (input)="onSearchChange()"
+    class="search-input"
+  />
+
+  <button class="add-btn" (click)="add()">Add Load</button>
+</div>
+
+<div *ngIf="loading">Loading...</div>
+<div *ngIf="error" class="error">{{ error }}</div>
+
+<div class="table-container">
+  <table border="1" cellpadding="8" cellspacing="0" *ngIf="loads.length > 0">
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Origin</th>
+      <th>Destination</th>
+      <th>Weight</th>
+      <th>Status</th>
+      <th>Actions</th>
+    </tr>
+
+    <tr *ngFor="let l of loads">
+      <td>{{ l.id }}</td>
+      <td>{{ l.loadName }}</td>
+      <td>{{ l.origin }}</td>
+      <td>{{ l.destination }}</td>
+      <td>{{ l.weight }}</td>
+      <td>{{ l.status }}</td>
+      <td>
+        <button (click)="view(l.id!)">View</button>
+        <button (click)="edit(l.id!)">Edit</button>
+        <button (click)="delete(l.id!)">Delete</button>
+      </td>
+    </tr>
+  </table>
+
+  <div *ngIf="!loading && loads.length === 0">
+    No loads found.
+  </div>
+</div>

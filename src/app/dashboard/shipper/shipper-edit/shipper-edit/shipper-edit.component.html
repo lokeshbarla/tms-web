@@ -1,0 +1,53 @@
+<h2>Edit Shipper</h2>
+
+<div *ngIf="loading">Loading...</div>
+<p class="error" *ngIf="error">{{ error }}</p>
+
+<form *ngIf="!loading" (ngSubmit)="update()" class="form">
+
+  <div class="form-group">
+    <label for="companyName">Company Name</label>
+    <input
+      id="companyName"
+      type="text"
+      [(ngModel)]="shipper.companyName"
+      name="companyName"
+      required>
+  </div>
+
+  <div class="form-group">
+    <label for="contactPerson">Contact Person</label>
+    <input
+      id="contactPerson"
+      type="text"
+      [(ngModel)]="shipper.contactPerson"
+      name="contactPerson"
+      required>
+  </div>
+
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input
+      id="email"
+      type="email"
+      [(ngModel)]="shipper.email"
+      name="email"
+      required>
+  </div>
+
+  <div class="form-group">
+    <label for="phone">Phone</label>
+    <input
+      id="phone"
+      type="text"
+      [(ngModel)]="shipper.phone"
+      name="phone"
+      required>
+  </div>
+
+  <div class="form-actions">
+    <button type="submit">Update</button>
+    <button type="button" (click)="cancel()">Cancel</button>
+  </div>
+
+</form>

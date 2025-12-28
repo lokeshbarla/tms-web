@@ -1,0 +1,19 @@
+<div class="student-edit">
+  <h2>Edit Student {{ student.id }}</h2>
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <form (ngSubmit)="updateStudent()">
+    <label>Name:</label><br>
+    <input type="text" [(ngModel)]="student.name" name="name" required /><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" [(ngModel)]="student.email" name="email" required /><br><br>
+
+    <label>Phone:</label><br>
+    <input type="text" [(ngModel)]="student.phone" name="phone" required /><br><br>
+
+    <button type="submit" [disabled]="loading">
+      {{ loading ? 'Updating...' : 'Update' }}
+    </button>
+  </form>
+</div>

@@ -1,0 +1,14 @@
+<h2>View Load</h2>
+
+<div *ngIf="loading">Loading...</div>
+<p class="error" *ngIf="error">{{ error }}</p>
+
+<div *ngIf="!loading && load">
+  <p><b>Load Name:</b> {{ load.loadName }}</p>
+  <p><b>Origin:</b> {{ load.origin }}</p>
+  <p><b>Destination:</b> {{ load.destination }}</p>
+  <p><b>Weight:</b> {{ load.weight }}</p>
+  <p><b>Status:</b> {{ load.status }}</p>
+
+  <button (click)="back()">Back</button>
+</div>

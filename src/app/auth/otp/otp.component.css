@@ -1,0 +1,19 @@
+.top-popup {
+  position: fixed;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+  transition: top 0.5s ease;
+  z-index: 9999;
+}
+
+.top-popup.show {
+  top: 20px;
+}

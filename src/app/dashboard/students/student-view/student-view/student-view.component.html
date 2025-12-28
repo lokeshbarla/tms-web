@@ -1,0 +1,10 @@
+<div class="student-view">
+  <h2>View Student {{ student?.id }}</h2>
+  <div *ngIf="error" class="error">{{ error }}</div>
+  <div *ngIf="student">
+    <p><strong>Name:</strong> {{ student.name }}</p>
+    <p><strong>Email:</strong> {{ student.email }}</p>
+    <p><strong>Phone:</strong> {{ student.phone }}</p>
+  </div>
+  <div *ngIf="!student && !error">Loading...</div>
+</div>

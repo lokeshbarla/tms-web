@@ -1,0 +1,30 @@
+.form {
+  max-width: 400px;
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 6px;
+}
+
+.form-actions {
+  margin-top: 15px;
+}
+
+button {
+  margin-right: 10px;
+}
+
+.error {
+  color: red;
+}

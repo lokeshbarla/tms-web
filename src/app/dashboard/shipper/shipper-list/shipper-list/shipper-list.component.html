@@ -1,0 +1,58 @@
+<div class="shippers-list">
+  <h2>Shippers List</h2>
+
+  <!-- Search + Add -->
+  <div class="header-actions" style="margin-bottom: 15px;">
+    <input
+      type="text"
+      placeholder="Search by company or ID"
+      [(ngModel)]="searchText"
+      (input)="onSearchChange()"
+      class="search-input"
+    />
+    <button class="add-btn" (click)="add()">Add Shipper</button>
+  </div>
+
+  <!-- Loading -->
+  <div *ngIf="loading">Loading...</div>
+
+  <!-- Error -->
+  <div *ngIf="error" class="error" style="color:red;">
+    {{ error }}
+  </div>
+
+  <!-- Table -->
+  <table *ngIf="!loading && shippers.length > 0" border="1" cellpadding="6">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Company</th>
+        <th>Contact</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let s of shippers">
+        <td>{{ s.id }}</td>
+        <td>{{ s.companyName }}</td>
+        <td>{{ s.contactPerson }}</td>
+        <td>{{ s.email }}</td>
+        <td>{{ s.phone }}</td>
+        <td>
+          <!-- IMPORTANT: non-null assertion -->
+          <button (click)="view(s.id!)">View</button>
+          <button (click)="edit(s.id!)">Edit</button>
+          <button (click)="delete(s.id!)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Empty state -->
+  <div *ngIf="!loading && shippers.length === 0">
+    No shippers found.
+  </div>
+</div>

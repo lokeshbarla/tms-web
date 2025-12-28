@@ -1,1 +1,393 @@
-/* You can add global styles to this file, and also import other style files */
+/* GLOBAL POPUP STYLES */
+.popup {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 15px;
+  z-index: 99999;
+  animation: slideIn 0.3s ease-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.popup.success {
+  background-color: #28a745;
+}
+
+.popup.error {
+  background-color: #dc3545;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(120%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+
+
+/* COMMON AUTH BACKGROUND */
+.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #999eb1, #260943);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* COMMON AUTH CARD */
+.auth-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* COMMON AUTH BACKGROUND */
+.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #7d86b0, #120321);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* COMMON AUTH CARD */
+.auth-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* OTP Popup Animation */
+.otp-popup {
+  text-align: center;
+  font-size: 16px;
+  animation: slideIn 0.5s ease forwards;
+}
+
+@keyframes slideIn {
+  0% { transform: translateY(-20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  .auth-card {
+    width: 90%;
+    padding: 30px;
+  }
+}
+
+/*enter otp styles*/
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* COMMON AUTH BACKGROUND */
+.auth-bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #26b0a0, #0a2b32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* COMMON AUTH CARD */
+.auth-card {
+  width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 576px) {
+  .auth-card {
+    width: 90%;
+    padding: 30px;
+  }
+}
+/* SIGNUP BACKGROUND 
+/* ===== FULL PAGE BACKGROUND ===== */
+.signup-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #dbe1f1, #24114d);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.signup-container {
+  display: flex;
+  width: 900px;
+  height: 520px;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== LEFT IMAGE / VIDEO ===== */
+.signup-left {
+  flex: 1;
+  overflow: hidden;
+  background: #000;
+}
+
+.signup-left img,
+.signup-left video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== RIGHT FORM ===== */
+.signup-right {
+  flex: 1;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ===== HEADING ===== */
+.signup-right h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1e0537;
+  margin-bottom: 28px;
+}
+
+/* ===== FORM LABELS ===== */
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+/* ===== INPUTS ===== */
+.form-control {
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid #d0d0d0;
+  padding: 0 12px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.form-control:focus {
+  border-color: #5c67f2;
+  box-shadow: 0 0 0 3px rgba(92, 103, 242, 0.15);
+}
+
+/* ===== BUTTON ===== */
+button.btn {
+  height: 46px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  background: linear-gradient(135deg, #5c67f2, #6f79ff);
+  border: none;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(92, 103, 242, 0.4);
+}
+
+/* ===== ALERTS ===== */
+.alert {
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.alert-success {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.alert-danger {
+  background: #fdecea;
+  color: #a71d2a;
+}
+
+/* ===== LOGIN LINK ===== */
+.signup-right p {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #555;
+}
+
+.signup-right a {
+  color: #5c67f2;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-right a:hover {
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .signup-container {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .signup-left {
+    height: 220px;
+  }
+
+  .signup-right {
+    padding: 35px;
+  }
+
+  .signup-right h2 {
+    font-size: 28px;
+  }
+}
+
+/*reset password styles/*
+/* ===== FULL PAGE BACKGROUND ===== */
+.auth-bg {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #c4c9e2, #1e0537);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== CARD CONTAINER ===== */
+.auth-container {
+  display: flex;
+  width: 900px;
+  height: 520px;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+/* ===== LEFT VIDEO ===== */
+.auth-left {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-left video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.85); /* optional dark overlay */
+}
+
+/* ===== RIGHT FORM ===== */
+.auth-right {
+  flex: 1;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* ===== FORM ELEMENTS ===== */
+.auth-right h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e0537;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-control {
+  height: 42px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 0 10px;
+  margin-top: 5px;
+}
+
+.form-control:focus {
+  border-color: #5c67f2;
+  box-shadow: 0 0 0 2px rgba(92, 103, 242, 0.15);
+}
+
+/* BUTTON */
+button.btn {
+  height: 44px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+/* ALERTS */
+.alert {
+  font-size: 14px;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.alert-success {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .auth-container {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .auth-left {
+    height: 200px;
+  }
+
+  .auth-right {
+    padding: 30px;
+  }
+}

@@ -1,0 +1,12 @@
+<h2>View Shipper</h2>
+
+<div *ngIf="loading">Loading...</div>
+
+<div *ngIf="!loading">
+  <p><b>Company Name:</b> {{ shipper.companyName }}</p>
+  <p><b>Contact Person:</b> {{ shipper.contactPerson }}</p>
+  <p><b>Email:</b> {{ shipper.email }}</p>
+  <p><b>Phone:</b> {{ shipper.phone }}</p>
+
+  <button (click)="back()">Back</button>
+</div>

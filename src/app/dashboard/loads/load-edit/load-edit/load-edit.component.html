@@ -1,0 +1,38 @@
+<h2>Edit Load</h2>
+
+<div *ngIf="loading">Loading...</div>
+<p class="error" *ngIf="error">{{ error }}</p>
+
+<form *ngIf="!loading" (ngSubmit)="update()" class="form">
+
+  <div class="form-group">
+    <label>Load Name</label>
+    <input [(ngModel)]="load.loadName" name="loadName" required>
+  </div>
+
+  <div class="form-group">
+    <label>Origin</label>
+    <input [(ngModel)]="load.origin" name="origin" required>
+  </div>
+
+  <div class="form-group">
+    <label>Destination</label>
+    <input [(ngModel)]="load.destination" name="destination" required>
+  </div>
+
+  <div class="form-group">
+    <label>Weight</label>
+    <input type="number" [(ngModel)]="load.weight" name="weight" required>
+  </div>
+
+  <div class="form-group">
+    <label>Status</label>
+    <input [(ngModel)]="load.status" name="status" required>
+  </div>
+
+  <div class="form-actions">
+    <button type="submit">Update</button>
+    <button type="button" (click)="cancel()">Cancel</button>
+  </div>
+
+</form>

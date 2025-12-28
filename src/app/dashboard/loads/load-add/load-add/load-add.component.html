@@ -1,0 +1,28 @@
+<h2>Add Load</h2>
+
+<!-- Error message -->
+<div *ngIf="error" class="error" style="color:red; margin-bottom:10px;">
+  {{ error }}
+</div>
+
+<form (ngSubmit)="saveLoad()">
+
+  <label>Load Name:</label><br>
+  <input type="text" [(ngModel)]="load.loadName" name="loadName" /><br><br>
+
+  <label>Origin:</label><br>
+  <input type="text" [(ngModel)]="load.origin" name="origin" /><br><br>
+
+  <label>Destination:</label><br>
+  <input type="text" [(ngModel)]="load.destination" name="destination" /><br><br>
+
+  <label>Weight:</label><br>
+  <input type="number" [(ngModel)]="load.weight" name="weight" /><br><br>
+
+  <label>Status:</label><br>
+  <input type="text" [(ngModel)]="load.status" name="status" /><br><br>
+
+  <button type="submit" [disabled]="loading">
+    {{ loading ? 'Saving...' : 'Save' }}
+  </button>
+</form>

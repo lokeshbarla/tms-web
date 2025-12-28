@@ -1,0 +1,217 @@
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 4px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  background-color: #1f800a;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse; /* column lines */
+  margin-top: 10px;
+  background-color: #fff;
+}
+
+/* Header */
+th {
+  background-color: #e4ea2e;
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ccc;
+  font-weight: 600;
+}
+
+/* Body cells */
+td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Hover */
+tr:hover {
+  background-color: #f9f9f9;
+}
+
+/* Action buttons */
+td button {
+  margin-right: 5px;
+}
+
+td button:nth-child(1) {
+  background-color: #17a2b8; /* View */
+}
+
+td button:nth-child(2) {
+  background-color: #ffc107; /* Edit */
+  color: #000;
+}
+
+td button:nth-child(3) {
+  background-color: #dc3545; /* Delete */
+}
+.shippers-list {
+  padding: 10px;
+}
+
+/* Header row */
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Curved search input */
+.search-input {
+  width: 260px;
+  padding: 8px 15px;
+  border-radius: 25px;     /* CURVED */
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.search-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Add button */
+.add-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #0056b3;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f5f5f5;
+}
+.shippers-list {
+  padding: 10px;
+}
+
+/* Header row */
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Curved search input */
+.search-input {
+  width: 260px;
+  padding: 8px 15px;
+  border-radius: 25px;     /* CURVED */
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.search-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* Add button */
+.add-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #0056b3;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #f5f5f5;
+}
+.shippers-list {
+  padding: 10px;
+}
+
+/* Header row */
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Curved search input */
+.search-input {
+  width: 260px;
+  padding: 8px 15px;
+  border-radius: 25px;     /* CURVED */
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Focus effect */
+.search-input:focus {
+  border-color: #24b70d;
+  box-shadow: 0 0 5px rgba(4, 135, 39, 0.4);
+}
+
+/* Add button */
+.add-btn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #14be39;
+  color: rgb(222, 232, 222);
+  border: none;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #21622e;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  background: #e1e50f;
+}
